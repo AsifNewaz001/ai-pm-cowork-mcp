@@ -1,5 +1,7 @@
 # AI PM Cowork MCP
 
+[![CI](https://github.com/AsifNewaz001/ai-pm-cowork-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/AsifNewaz001/ai-pm-cowork-mcp/actions/workflows/ci.yml)
+
 An MCP server that gives a product manager's AI assistant the things a language model is bad at: arithmetic, statistics, and checking a claim against the records behind it. Claude writes the PRD, the readout or the status update; this server ranks the backlog with the working shown, runs the A/B test statistics, groups the feedback into themes you can audit, and recomputes every number in a report from raw data before it goes out. It runs locally, needs no API key, and knows nothing about your company until you tell it in one config file.
 
 ## Why it is different

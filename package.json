@@ -31,7 +31,8 @@
     "start": "node dist/src/index.js",
     "start:http": "node dist/src/index.js --http",
     "examples": "node scripts/generate-examples.mjs",
-    "demo": "npm run build && node scripts/demo.mjs"
+    "demo": "npm run build && node scripts/demo.mjs",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "mcp",
