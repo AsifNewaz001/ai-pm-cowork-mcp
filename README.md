@@ -230,7 +230,7 @@ Serves streamable HTTP at `http://127.0.0.1:3333/mcp` with a health check at `/h
 - The experiment tools assume independent users and a fixed sample size decided in advance. They do not correct for peeking or for several primary metrics.
 - `check_reported_numbers` can only recompute what your metric definition describes. If the definition is wrong, the recomputed value is wrong in the same way.
 - The Jira, Linear and Notion adapters are tested against the request shape each API documents, with a stand-in for the network. They have not been run against live accounts in this repository's tests.
-- Developed and tested on Node.js 26.
+- Tested on Node.js 20 and 26.
 
 ## Development
 
