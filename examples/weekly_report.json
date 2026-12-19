@@ -1,0 +1,46 @@
+{
+  "description": "A March business review for the fictional Acme Commerce, with three numbers overstated the way real reports go wrong: a retried export counted twice, a date filter that let February in, and QA test orders left in. Pass `arguments` to check_reported_numbers.",
+  "tool": "check_reported_numbers",
+  "arguments": {
+    "source": "orders",
+    "id_field": "order_id",
+    "date_field": "created_at",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "exclude": [
+      {
+        "field": "is_test",
+        "op": "eq",
+        "value": true
+      }
+    ],
+    "claims": [
+      {
+        "label": "Orders delivered in March",
+        "reported": 280,
+        "metric": "orders_delivered"
+      },
+      {
+        "label": "March GMV (USD)",
+        "reported": 50498,
+        "metric": "gmv"
+      },
+      {
+        "label": "Delivery success rate (%)",
+        "reported": 88.4,
+        "metric": "delivery_success_rate"
+      },
+      {
+        "label": "Active customers",
+        "reported": 150,
+        "metric": "active_customers"
+      }
+    ]
+  },
+  "truth": {
+    "orders_delivered": 268,
+    "gmv": 42568.47,
+    "delivery_success_rate": 88.45,
+    "active_customers": 136
+  }
+}

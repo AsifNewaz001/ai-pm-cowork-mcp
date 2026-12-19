@@ -1,0 +1,66 @@
+{
+  "name": "ai-pm-cowork-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server for product managers: transparent backlog scoring, experiment statistics, feedback synthesis, and a sanity check of reported numbers against raw records.",
+  "type": "module",
+  "bin": {
+    "ai-pm-cowork-mcp": "dist/src/index.js"
+  },
+  "main": "dist/src/api.js",
+  "types": "dist/src/api.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/api.d.ts",
+      "default": "./dist/src/api.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "examples",
+    "frameworks",
+    "templates",
+    "docs",
+    "pmcowork.config.example.json",
+    "README.md",
+    "CREDITS.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "start": "node dist/src/index.js",
+    "start:http": "node dist/src/index.js --http",
+    "examples": "node scripts/generate-examples.mjs",
+    "demo": "npm run build && node scripts/demo.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "product-management",
+    "prioritization",
+    "ab-testing",
+    "prd",
+    "claude"
+  ],
+  "author": "Asif Newaz",
+  "homepage": "https://github.com/AsifNewaz001/ai-pm-cowork-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AsifNewaz001/ai-pm-cowork-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AsifNewaz001/ai-pm-cowork-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

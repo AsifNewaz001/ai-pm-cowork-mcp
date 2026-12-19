@@ -1,0 +1,151 @@
+id,created_at,source,segment,text
+FB-0118,2026-02-01,support_ticket,SMB,"Support was quick and helpful this time, thank you."
+FB-0059,2026-02-02,app_review,SMB,My order arrived three days late and nobody told me about the delay.
+FB-0067,2026-02-02,support_ticket,Enterprise,The app crashes whenever I open the orders list on my tablet.
+FB-0071,2026-02-02,feature_request,SMB,The analytics dashboard does not show returns by reason.
+FB-0144,2026-02-03,interview,Mid-market,My order arrived three days late and nobody told me about the delay.
+FB-0088,2026-02-04,feature_request,SMB,Please let us schedule a weekly export of the sales report.
+FB-0020,2026-02-05,app_review,Mid-market,The app crashes whenever I open the orders list on my tablet.
+FB-0097,2026-02-05,interview,SMB,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0005,2026-02-07,support_ticket,Mid-market,Verification took a week and I had to upload the same document three times.
+FB-0078,2026-02-07,support_ticket,Mid-market,The mobile app freezes when I scan more than ten parcels.
+FB-0085,2026-02-07,support_ticket,SMB,The app crashes whenever I open the orders list on my tablet.
+FB-0091,2026-02-07,support_ticket,SMB,"Support was quick and helpful this time, thank you."
+FB-0045,2026-02-09,feature_request,Enterprise,Fees went up without any notice.
+FB-0058,2026-02-09,feature_request,SMB,Bulk upload worked last month and now times out.
+FB-0006,2026-02-10,app_review,Mid-market,"Support was quick and helpful this time, thank you."
+FB-0015,2026-02-10,interview,SMB,Sign up was easy but connecting our store was not.
+FB-0117,2026-02-10,app_review,SMB,Loading the dashboard is really slow in the morning.
+FB-0127,2026-02-10,support_ticket,Enterprise,Loading the dashboard is really slow in the morning.
+FB-0001,2026-02-11,feature_request,SMB,The bulk upload template rejects valid postcodes.
+FB-0051,2026-02-11,interview,Mid-market,I was charged twice for one order and the refund is taking forever.
+FB-0105,2026-02-11,interview,SMB,I was charged twice for one order and the refund is taking forever.
+FB-0132,2026-02-11,support_ticket,SMB,Found a bug: the filter resets every time I go back a page.
+FB-0150,2026-02-11,interview,SMB,"Getting started was hard, the setup guide skips the payment step."
+FB-0089,2026-02-12,app_review,SMB,My order arrived three days late and nobody told me about the delay.
+FB-0114,2026-02-12,support_ticket,Mid-market,"Support was quick and helpful this time, thank you."
+FB-0115,2026-02-12,support_ticket,SMB,"Getting started was hard, the setup guide skips the payment step."
+FB-0034,2026-02-13,support_ticket,Mid-market,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0111,2026-02-13,app_review,SMB,My order arrived three days late and nobody told me about the delay.
+FB-0141,2026-02-13,app_review,SMB,My order arrived three days late and nobody told me about the delay.
+FB-0145,2026-02-13,app_review,SMB,Found a bug: the filter resets every time I go back a page.
+FB-0147,2026-02-13,interview,Mid-market,Refund was approved eight days ago and the money is still not back.
+FB-0040,2026-02-14,feature_request,SMB,Fees went up without any notice.
+FB-0057,2026-02-14,app_review,Mid-market,Loading the dashboard is really slow in the morning.
+FB-0129,2026-02-14,interview,Mid-market,Settlement reports do not match the payout we actually received.
+FB-0135,2026-02-14,interview,Mid-market,Refund was approved eight days ago and the money is still not back.
+FB-0042,2026-02-16,interview,Mid-market,Second delayed delivery this month. The tracking page still said on time.
+FB-0053,2026-02-16,interview,SMB,I was charged twice for one order and the refund is taking forever.
+FB-0133,2026-02-16,support_ticket,Enterprise,Verification took a week and I had to upload the same document three times.
+FB-0029,2026-02-19,support_ticket,SMB,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0033,2026-02-19,feature_request,Mid-market,The bulk upload template rejects valid postcodes.
+FB-0062,2026-02-19,feature_request,SMB,Bulk upload of orders keeps failing on files with more than 500 rows.
+FB-0074,2026-02-19,interview,SMB,The package took too long and the estimate kept changing.
+FB-0075,2026-02-19,support_ticket,Mid-market,Verification took a week and I had to upload the same document three times.
+FB-0101,2026-02-19,support_ticket,Mid-market,The app crashes whenever I open the orders list on my tablet.
+FB-0008,2026-02-20,interview,SMB,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0012,2026-02-20,feature_request,Mid-market,Fees went up without any notice.
+FB-0013,2026-02-20,support_ticket,Mid-market,Settlement reports do not match the payout we actually received.
+FB-0087,2026-02-20,app_review,Mid-market,The app crashes whenever I open the orders list on my tablet.
+FB-0003,2026-02-21,support_ticket,SMB,Second delayed delivery this month. The tracking page still said on time.
+FB-0031,2026-02-21,support_ticket,SMB,Settlement reports do not match the payout we actually received.
+FB-0047,2026-02-21,support_ticket,SMB,The support agent closed my ticket without answering the question.
+FB-0086,2026-02-21,interview,SMB,Refund was approved eight days ago and the money is still not back.
+FB-0113,2026-02-22,feature_request,Mid-market,"Pricing is confusing, I cannot predict the cost of a shipment before booking."
+FB-0143,2026-02-22,interview,SMB,"Getting started was hard, the setup guide skips the payment step."
+FB-0148,2026-02-22,support_ticket,SMB,"Support was quick and helpful this time, thank you."
+FB-0064,2026-02-23,app_review,SMB,The package took too long and the estimate kept changing.
+FB-0110,2026-02-24,app_review,Mid-market,Second delayed delivery this month. The tracking page still said on time.
+FB-0120,2026-02-24,interview,Enterprise,Settlement reports do not match the payout we actually received.
+FB-0052,2026-02-25,support_ticket,SMB,"We need bulk upload for address changes, doing them one by one is painful."
+FB-0016,2026-02-26,support_ticket,SMB,"Support was quick and helpful this time, thank you."
+FB-0019,2026-02-26,interview,SMB,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0056,2026-02-26,support_ticket,Mid-market,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0095,2026-02-26,support_ticket,Mid-market,The app crashes whenever I open the orders list on my tablet.
+FB-0136,2026-02-26,app_review,Mid-market,The package took too long and the estimate kept changing.
+FB-0028,2026-02-27,support_ticket,SMB,Verification took a week and I had to upload the same document three times.
+FB-0134,2026-02-27,app_review,Mid-market,No reply from support for four days on an urgent ticket.
+FB-0046,2026-02-28,support_ticket,SMB,The app crashes whenever I open the orders list on my tablet.
+FB-0124,2026-02-28,app_review,Mid-market,The package took too long and the estimate kept changing.
+FB-0017,2026-03-01,interview,SMB,Sign up was easy but connecting our store was not.
+FB-0072,2026-03-01,interview,SMB,Settlement reports do not match the payout we actually received.
+FB-0077,2026-03-01,feature_request,SMB,"I need to export orders by region, the current report only has totals."
+FB-0049,2026-03-02,interview,SMB,Still waiting for a parcel that was promised last Tuesday.
+FB-0063,2026-03-02,support_ticket,SMB,"Getting started was hard, the setup guide skips the payment step."
+FB-0121,2026-03-02,app_review,SMB,Delivery was late again and the customer blamed our shop for it.
+FB-0018,2026-03-03,feature_request,SMB,"I need to export orders by region, the current report only has totals."
+FB-0024,2026-03-03,interview,Mid-market,I was charged twice for one order and the refund is taking forever.
+FB-0027,2026-03-03,app_review,Mid-market,Still waiting for a parcel that was promised last Tuesday.
+FB-0081,2026-03-03,interview,SMB,Second delayed delivery this month. The tracking page still said on time.
+FB-0093,2026-03-03,interview,Enterprise,I was charged twice for one order and the refund is taking forever.
+FB-0060,2026-03-04,support_ticket,SMB,I was charged twice for one order and the refund is taking forever.
+FB-0098,2026-03-04,feature_request,Mid-market,Please let us schedule a weekly export of the sales report.
+FB-0099,2026-03-04,support_ticket,Mid-market,"Support was quick and helpful this time, thank you."
+FB-0002,2026-03-06,interview,Mid-market,My order arrived three days late and nobody told me about the delay.
+FB-0025,2026-03-06,support_ticket,Mid-market,Delivery was late again and the customer blamed our shop for it.
+FB-0030,2026-03-06,app_review,SMB,The package took too long and the estimate kept changing.
+FB-0037,2026-03-06,support_ticket,Enterprise,The mobile app freezes when I scan more than ten parcels.
+FB-0068,2026-03-06,app_review,Mid-market,The support agent closed my ticket without answering the question.
+FB-0076,2026-03-06,interview,Mid-market,The package took too long and the estimate kept changing.
+FB-0092,2026-03-06,app_review,SMB,Delivery was late again and the customer blamed our shop for it.
+FB-0126,2026-03-06,interview,Mid-market,The package took too long and the estimate kept changing.
+FB-0139,2026-03-06,support_ticket,Mid-market,Delivery was late again and the customer blamed our shop for it.
+FB-0011,2026-03-07,interview,SMB,Second delayed delivery this month. The tracking page still said on time.
+FB-0044,2026-03-07,app_review,Enterprise,Loading the dashboard is really slow in the morning.
+FB-0061,2026-03-07,interview,SMB,Still waiting for a parcel that was promised last Tuesday.
+FB-0138,2026-03-07,support_ticket,SMB,No reply from support for four days on an urgent ticket.
+FB-0004,2026-03-08,feature_request,SMB,"Our payout is missing again, please email me at pat.lee@example.com or call +1 (555) 010-2030."
+FB-0021,2026-03-08,support_ticket,SMB,"Getting started was hard, the setup guide skips the payment step."
+FB-0038,2026-03-08,support_ticket,Mid-market,Still waiting for a parcel that was promised last Tuesday.
+FB-0079,2026-03-08,interview,SMB,Refund was approved eight days ago and the money is still not back.
+FB-0149,2026-03-08,feature_request,Mid-market,"I need to export orders by region, the current report only has totals."
+FB-0007,2026-03-09,app_review,Mid-market,The support agent closed my ticket without answering the question.
+FB-0026,2026-03-09,support_ticket,Mid-market,The package took too long and the estimate kept changing.
+FB-0131,2026-03-09,app_review,Mid-market,Second delayed delivery this month. The tracking page still said on time.
+FB-0009,2026-03-10,support_ticket,Mid-market,The support agent closed my ticket without answering the question.
+FB-0103,2026-03-10,interview,Mid-market,Sign up was easy but connecting our store was not.
+FB-0125,2026-03-10,support_ticket,SMB,The support agent closed my ticket without answering the question.
+FB-0023,2026-03-11,support_ticket,Mid-market,Found a bug: the filter resets every time I go back a page.
+FB-0041,2026-03-11,support_ticket,SMB,I was charged twice on card 4111 1111 1111 1111 and the refund has not arrived.
+FB-0142,2026-03-11,interview,SMB,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0032,2026-03-12,feature_request,SMB,"I need to export orders by region, the current report only has totals."
+FB-0080,2026-03-12,interview,SMB,Sign up was easy but connecting our store was not.
+FB-0128,2026-03-12,support_ticket,SMB,Found a bug: the filter resets every time I go back a page.
+FB-0043,2026-03-13,support_ticket,SMB,"Getting started was hard, the setup guide skips the payment step."
+FB-0055,2026-03-14,support_ticket,Enterprise,No reply from support for four days on an urgent ticket.
+FB-0065,2026-03-14,interview,SMB,I was charged twice for one order and the refund is taking forever.
+FB-0054,2026-03-15,app_review,Mid-market,Delivery was late again and the customer blamed our shop for it.
+FB-0112,2026-03-15,support_ticket,SMB,Bulk upload of orders keeps failing on files with more than 500 rows.
+FB-0116,2026-03-15,support_ticket,Mid-market,The bulk upload template rejects valid postcodes.
+FB-0140,2026-03-15,support_ticket,SMB,My order arrived three days late and nobody told me about the delay.
+FB-0096,2026-03-16,feature_request,Enterprise,Please let us schedule a weekly export of the sales report.
+FB-0130,2026-03-16,feature_request,Mid-market,The new fee for small parcels is too expensive for low-margin items.
+FB-0069,2026-03-17,support_ticket,SMB,Bulk upload worked last month and now times out.
+FB-0070,2026-03-17,feature_request,Mid-market,The analytics dashboard does not show returns by reason.
+FB-0073,2026-03-17,support_ticket,SMB,The app crashes whenever I open the orders list on my tablet.
+FB-0109,2026-03-17,app_review,SMB,"Support was quick and helpful this time, thank you."
+FB-0048,2026-03-18,interview,SMB,Fees went up without any notice.
+FB-0123,2026-03-18,support_ticket,SMB,Verification took a week and I had to upload the same document three times.
+FB-0137,2026-03-18,support_ticket,Enterprise,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0090,2026-03-20,interview,Mid-market,Second delayed delivery this month. The tracking page still said on time.
+FB-0010,2026-03-21,support_ticket,SMB,Loading the dashboard is really slow in the morning.
+FB-0035,2026-03-21,app_review,SMB,Still waiting for a parcel that was promised last Tuesday.
+FB-0036,2026-03-21,app_review,SMB,The support agent closed my ticket without answering the question.
+FB-0039,2026-03-21,app_review,SMB,The mobile app freezes when I scan more than ten parcels.
+FB-0050,2026-03-21,feature_request,SMB,"I need to export orders by region, the current report only has totals."
+FB-0094,2026-03-21,support_ticket,SMB,Found a bug: the filter resets every time I go back a page.
+FB-0104,2026-03-21,support_ticket,Enterprise,Still waiting for a parcel that was promised last Tuesday.
+FB-0066,2026-03-22,app_review,Enterprise,The mobile app freezes when I scan more than ten parcels.
+FB-0146,2026-03-22,app_review,Mid-market,Loading the dashboard is really slow in the morning.
+FB-0014,2026-03-23,interview,Enterprise,My order arrived three days late and nobody told me about the delay.
+FB-0100,2026-03-23,interview,SMB,Refund was approved eight days ago and the money is still not back.
+FB-0102,2026-03-23,app_review,SMB,Delivery was late again and the customer blamed our shop for it.
+FB-0108,2026-03-23,interview,SMB,Refund was approved eight days ago and the money is still not back.
+FB-0083,2026-03-24,interview,Mid-market,Delivery was late again and the customer blamed our shop for it.
+FB-0084,2026-03-24,feature_request,SMB,Bulk upload worked last month and now times out.
+FB-0106,2026-03-27,interview,SMB,The package took too long and the estimate kept changing.
+FB-0119,2026-03-27,support_ticket,SMB,Refund was approved eight days ago and the money is still not back.
+FB-0022,2026-03-28,interview,Mid-market,Our payout for last week has not landed yet and there is no status anywhere.
+FB-0082,2026-03-28,app_review,SMB,The package took too long and the estimate kept changing.
+FB-0107,2026-03-29,support_ticket,Mid-market,Settlement reports do not match the payout we actually received.
+FB-0122,2026-03-29,interview,SMB,Delivery was late again and the customer blamed our shop for it.

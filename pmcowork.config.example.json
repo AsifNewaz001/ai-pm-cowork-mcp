@@ -1,0 +1,44 @@
+{
+  "company": {
+    "name": "Acme Commerce",
+    "verticals": ["Marketplace", "Logistics", "Payments"],
+    "currency": "USD"
+  },
+  "glossary": {
+    "GMV": "Gross merchandise value: total value of orders placed, before cancellations and returns."
+  },
+  "metrics": {
+    "orders_delivered": {
+      "description": "Orders with status delivered",
+      "aggregation": "count",
+      "filter": [{ "field": "status", "op": "eq", "value": "delivered" }]
+    },
+    "delivery_success_rate": {
+      "description": "Delivered orders as a share of orders that reached a final state",
+      "aggregation": "ratio",
+      "numerator_filter": [{ "field": "status", "op": "eq", "value": "delivered" }],
+      "denominator_filter": [{ "field": "status", "op": "in", "value": ["delivered", "returned"] }],
+      "as_percent": true
+    }
+  },
+  "feedback": {
+    "themes": {
+      "delivery_delays": { "keywords": ["late", "delay", "delayed", "still waiting"], "severity": 4 },
+      "payouts_and_refunds": { "keywords": ["payout", "refund", "charged twice"], "severity": 5 }
+    }
+  },
+  "data_sources": {
+    "orders": { "adapter": "file", "entity": "orders", "options": { "dir": "./data", "date_fields": { "orders": "created_at" } } },
+    "status_events": { "adapter": "mock", "entity": "status_events" }
+  },
+  "trackers": {
+    "mock": { "adapter": "mock" },
+    "jira": { "adapter": "jira", "options": { "issue_type": "Task" } }
+  },
+  "default_tracker": "mock",
+  "workspace_dir": "./pm-workspace",
+  "data_dirs": ["./data"],
+  "addons": {
+    "knowledge": { "enabled": true, "paths": ["./notes"] }
+  }
+}

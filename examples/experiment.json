@@ -1,0 +1,32 @@
+{
+  "description": "A sample A/B test for analyze_experiment: a new checkout page with one guardrail metric.",
+  "tool": "analyze_experiment",
+  "arguments": {
+    "metric": "checkout conversion",
+    "control": {
+      "users": 10480,
+      "conversions": 1153
+    },
+    "variants": [
+      {
+        "name": "one-page checkout",
+        "users": 10391,
+        "conversions": 1268
+      }
+    ],
+    "guardrails": [
+      {
+        "name": "refund requests",
+        "higher_is_better": false,
+        "control": {
+          "users": 10480,
+          "conversions": 210
+        },
+        "variant": {
+          "users": 10391,
+          "conversions": 219
+        }
+      }
+    ]
+  }
+}
